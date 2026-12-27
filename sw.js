@@ -1,6 +1,6 @@
 // مسودة service worker محلية — دورة تطوير ثانية في حلقة 2026-11-30_0329 (مشتقة من قائمة ملفات المصدر الحقيقي، لم تُختبر بالتشغيل)
 // المشروع: pharaoh-memory-ar | الكاش: pharaoh-memory-ar-v2 | CORE من لقطة المصدر الحقيقي (sources/pharaoh-memory-ar/) فقط
-const CACHE = 'pharaoh-memory-ar-v9';
+const CACHE = 'pharaoh-memory-ar-v9-f959ef34';
 const PREFIX = 'pharaoh-memory-ar-';
 function isOwnCache(k) { return k.startsWith(PREFIX) && k !== CACHE; }
 const CORE = ['./', './index.html', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './icon.svg', './install.js', './manifest.json'];
